@@ -1,0 +1,48 @@
+.navbar {
+  height: 80px;
+  padding: 0 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 24px;
+  color: #2B1D16;
+}
+
+.nav-links,
+.nav-right {
+  display: flex;
+  gap: 40px;
+  
+}
+
+.nav-links a,
+.nav-right a {
+  font-size: 14px;
+  font-weight: 500;
+  position: relative;
+}
+
+.nav-links a.active,
+.nav-right a.active {
+  font-weight: 600;
+}
+
+.nav-links a.active::after,
+.nav-right a.active::after {
+  content: '';
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #1E1E1E;
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+}

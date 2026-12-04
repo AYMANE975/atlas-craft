@@ -1,0 +1,77 @@
+.form-titre {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.form-grille {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 24px;
+  margin-bottom: 40px;
+}
+
+.champ {
+  height: 48px;
+  padding: 0 16px;
+  border: 1px solid #D9D4CC;
+  border-radius: 8px;
+  background: #FFFFFF;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.champ-large {
+  grid-column: 1 / 3;
+}
+
+.paiement {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 24px;
+  border: 1px solid #1E1E1E;
+  border-radius: 8px;
+  background: #FFFFFF;
+}
+
+.radio {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #1E1E1E;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.radio::after {
+  content: '';
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #1E1E1E;
+}
+
+.paiement-titre {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.paiement-texte {
+  font-size: 12px;
+  color: #8A8580;
+  margin-top: 4px;
+}
+
+.erreur {
+  color: #B5562F;
+  font-size: 13px;
+  margin-top: 16px;
+}
+
+button.bouton {
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+}
