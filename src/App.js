@@ -10,6 +10,7 @@ import Confirmation from './pages/Confirmation';
 import Nouveautes from './pages/Nouveautes';
 import APropos from './pages/APropos';
 import Connexion from './pages/Connexion';
+import './App.css';
 
 function App() {
   const [panier, setPanier] = useState([]);
@@ -63,6 +64,7 @@ function validerCommande(infos) {
         <Route path="/a-propos" element={<APropos />} />
         <Route path="/connexion" element={<Connexion />} />
       </Routes>
+      <p className="signature">Réalisé par Aymane El Haimer & Adam Elmallaly</p>
     </div>
   );
 }
