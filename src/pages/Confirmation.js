@@ -7,8 +7,8 @@ function Confirmation({ commande }) {
   if (!commande) {
     return (
       <div className="confirmation">
-        <h1 className="confirmation-titre">Aucune commande en cours</h1>
-        <Link to="/boutique" className="bouton">Découvrir la boutique</Link>
+        <h1 className="confirmation-titre">No order in progress</h1>
+        <Link to="/boutique" className="bouton">Discover the shop</Link>
       </div>
     );
   }
@@ -16,19 +16,19 @@ function Confirmation({ commande }) {
   return (
     <div className="confirmation">
       <div className="icone-succes">✓</div>
-      <h1 className="confirmation-titre">Merci pour votre commande !</h1>
+      <h1 className="confirmation-titre">Thank you for your order!</h1>
       <p className="confirmation-texte">
-        Votre commande a bien été enregistrée. Vous paierez à la livraison.
+        Your order has been placed. You will pay on delivery.
       </p>
 
       <div className="details">
-        <div className="recap-ligne"><span>Numéro de commande</span><span>{commande.numero}</span></div>
-        <div className="recap-ligne"><span>Nom</span><span>{commande.nom}</span></div>
+        <div className="recap-ligne"><span>Order number</span><span>{commande.numero}</span></div>
+        <div className="recap-ligne"><span>Name</span><span>{commande.nom}</span></div>
         <div className="recap-ligne"><span>Total</span><span>{commande.total} DH</span></div>
-        <div className="recap-ligne"><span>Livraison estimée</span><span>3 à 5 jours</span></div>
+        <div className="recap-ligne"><span>Estimated delivery</span><span>3 to 5 days</span></div>
       </div>
 
-      <Link to="/boutique" className="bouton">Continuer mes achats</Link>
+      <Link to="/boutique" className="bouton">Continue shopping</Link>
     </div>
   );
 }

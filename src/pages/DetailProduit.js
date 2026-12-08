@@ -8,23 +8,23 @@ function DetailProduit({ ajouter }) {
   const produit = produits.find((p) => p.id === Number(id));
 
   if (!produit) {
-    return <div className="page"><h1>Produit introuvable</h1></div>;
+    return <div className="page"><h1>Product not found</h1></div>;
   }
 
   return (
     <div className="page">
-      <p className="breadcrumb">Accueil • Boutique • {produit.nom}</p>
+      <p className="breadcrumb">Home • Shop • {produit.nom}</p>
 
       <div className="detail">
         <img src={produit.image} alt={produit.nom} />
 
         <div>
           <h1 className="detail-titre">{produit.nom}</h1>
-          <p className="detail-sous-titre">Poterie artisanale de {produit.origine}</p>
+          <p className="detail-sous-titre">Handcrafted pottery from {produit.origine}</p>
           <p className="detail-prix">{produit.prix} DH</p>
           <p className="detail-texte">
-            Pièce façonnée et peinte à la main par des artisans marocains.
-            Chaque pièce est unique, en terre cuite naturelle.
+            Shaped and hand-painted by Moroccan artisans.
+            Every piece is unique, made of natural terracotta.
           </p>
 
           <div className="detail-boutons">
@@ -33,9 +33,9 @@ function DetailProduit({ ajouter }) {
               onClick={() => ajouter(produit)}
               style={{ border: 'none', cursor: 'pointer', marginTop: 0 }}
             >
-              Ajouter au panier
+              Add to cart
             </button>
-            <button className="bouton-contour">Ajouter aux favoris</button>
+            <button className="bouton-contour">Add to favorites</button>
           </div>
         </div>
       </div>

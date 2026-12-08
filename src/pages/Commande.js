@@ -17,7 +17,7 @@ function Commande({ panier, valider }) {
 
   function confirmer() {
     if (!infos.nom || !infos.telephone || !infos.adresse || !infos.ville) {
-      setErreur('Veuillez remplir tous les champs obligatoires.');
+      setErreur('Please fill in all required fields.');
       return;
     }
     valider(infos);
@@ -26,38 +26,38 @@ function Commande({ panier, valider }) {
 
   return (
     <div className="page">
-      <p className="breadcrumb">Accueil • Panier • Commande</p>
-      <h1 className="page-titre">Finaliser la commande</h1>
-      <p className="boutique-nombre">Livraison et paiement</p>
+      <p className="breadcrumb">Home • Cart • Checkout</p>
+      <h1 className="page-titre">Checkout</h1>
+      <p className="boutique-nombre">Delivery and payment</p>
 
       <div className="panier">
         <div>
-          <h2 className="form-titre">Adresse de livraison</h2>
+          <h2 className="form-titre">Shipping address</h2>
           <div className="form-grille">
-            <input className="champ" name="nom" placeholder="Nom complet" value={infos.nom} onChange={changer} />
-            <input className="champ" name="telephone" placeholder="Téléphone" value={infos.telephone} onChange={changer} />
-            <input className="champ champ-large" name="adresse" placeholder="Adresse" value={infos.adresse} onChange={changer} />
-            <input className="champ" name="ville" placeholder="Ville" value={infos.ville} onChange={changer} />
-            <input className="champ" name="codePostal" placeholder="Code postal" value={infos.codePostal} onChange={changer} />
+            <input className="champ" name="nom" placeholder="Full name" value={infos.nom} onChange={changer} />
+            <input className="champ" name="telephone" placeholder="Phone" value={infos.telephone} onChange={changer} />
+            <input className="champ champ-large" name="adresse" placeholder="Address" value={infos.adresse} onChange={changer} />
+            <input className="champ" name="ville" placeholder="City" value={infos.ville} onChange={changer} />
+            <input className="champ" name="codePostal" placeholder="Postal code" value={infos.codePostal} onChange={changer} />
           </div>
 
-          <h2 className="form-titre">Mode de paiement</h2>
+          <h2 className="form-titre">Payment method</h2>
           <div className="paiement">
             <span className="radio"></span>
             <div>
-              <p className="paiement-titre">Paiement à la livraison</p>
-              <p className="paiement-texte">Payez en espèces à la réception de votre commande</p>
+              <p className="paiement-titre">Cash on delivery</p>
+              <p className="paiement-texte">Pay in cash when you receive your order</p>
             </div>
           </div>
         </div>
 
         <div className="recap">
-          <h2 className="recap-titre">Récapitulatif</h2>
-          <div className="recap-ligne"><span>Sous-total</span><span>{total} DH</span></div>
-          <div className="recap-ligne"><span>Livraison</span><span>Gratuite</span></div>
-          <div className="recap-ligne"><span>Paiement</span><span>À la livraison</span></div>
+          <h2 className="recap-titre">Order summary</h2>
+          <div className="recap-ligne"><span>Subtotal</span><span>{total} DH</span></div>
+          <div className="recap-ligne"><span>Shipping</span><span>Free</span></div>
+          <div className="recap-ligne"><span>Payment</span><span>On delivery</span></div>
           <div className="recap-total"><span>Total</span><span>{total} DH</span></div>
-          <button className="bouton" onClick={confirmer}>Confirmer la commande</button>
+          <button className="bouton" onClick={confirmer}>Confirm order</button>
           {erreur && <p className="erreur">{erreur}</p>}
         </div>
       </div>

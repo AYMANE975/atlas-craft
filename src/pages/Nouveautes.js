@@ -8,9 +8,9 @@ function Nouveautes({ ajouter }) {
 
   return (
     <div className="page">
-      <p className="breadcrumb">Accueil • Nouveautés</p>
-      <h1 className="page-titre">Nouveautés</h1>
-      <p className="boutique-nombre">Les dernières pièces arrivées dans notre atelier</p>
+      <p className="breadcrumb">Home • New Arrivals</p>
+      <h1 className="page-titre">New Arrivals</h1>
+      <p className="boutique-nombre">The latest pieces from our workshop</p>
 
       <div className="grille">
         {nouveautes.map((p) => (

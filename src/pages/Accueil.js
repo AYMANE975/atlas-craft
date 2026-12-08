@@ -15,15 +15,15 @@ function Accueil({ajouter}) {
       "linear-gradient(to right, #EFEDEA 0%, #EFEDEA 45%, rgba(239,237,234,0) 100%), url('/images/hero.jpg')",
   }}
 >
-        <h1 className="hero-titre">L'artisanat marocain, chez vous</h1>
+        <h1 className="hero-titre">Moroccan craftsmanship, at your home</h1>
         <p className="hero-texte">
-          Des pièces uniques faites à la main par des artisans du Maroc.
+          Unique handmade pieces by artisans from Morocco.
         </p>
-        <Link to="/boutique" className="bouton">Découvrir la boutique</Link>
+        <Link to="/boutique" className="bouton">Discover the shop</Link>
       </section>
 
       <section className="page">
-        <h2 className="section-titre">Meilleures ventes</h2>
+        <h2 className="section-titre">Best sellers</h2>
         <div className="grille">
           {meilleuresVentes.map((p) => (
             <CarteProduit key={p.id} produit={p} ajouter={ajouter} />

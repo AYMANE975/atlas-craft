@@ -12,7 +12,7 @@ function CarteProduit({ produit,ajouter }) {
           <p className="carte-nom">{produit.nom}</p>
           <p className="carte-prix">{produit.prix} DH</p>
         </div>
-        <button className="carte-ajouter" onClick={() => ajouter(produit)}>Ajouter au panier</button>
+        <button className="carte-ajouter" onClick={() => ajouter(produit)}>Add to cart</button>
       </div>
     </div>
   );

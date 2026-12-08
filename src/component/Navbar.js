@@ -7,15 +7,15 @@ function Navbar({nombre}) {
       <NavLink to="/" className="logo">Atlas Craft</NavLink>
 
       <div className="nav-links">
-        <NavLink to="/" end>Accueil</NavLink>
-        <NavLink to="/boutique">Boutique</NavLink>
-        <NavLink to="/nouveautes">Nouveautés</NavLink>
-        <NavLink to="/a-propos">À propos</NavLink>
+        <NavLink to="/" end>Home</NavLink>
+        <NavLink to="/boutique">Shop</NavLink>
+        <NavLink to="/nouveautes">New Arrivals</NavLink>
+        <NavLink to="/a-propos">About</NavLink>
       </div>
 
       <div className="nav-right">
-        <NavLink to="/panier">Panier ({nombre})</NavLink>
-        <NavLink to="/connexion">Connexion</NavLink>
+        <NavLink to="/panier">Cart ({nombre})</NavLink>
+        <NavLink to="/connexion">Sign in</NavLink>
       </div>
     </nav>
   );

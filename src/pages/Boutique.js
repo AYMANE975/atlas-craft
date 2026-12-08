@@ -5,12 +5,12 @@ import './Boutique.css';
 function Boutique({ajouter}) {
   return (
     <div className="page">
-      <p className="breadcrumb">Accueil • Boutique</p>
-      <h1 className="page-titre">Poterie marocaine</h1>
+      <p className="breadcrumb">Home • Shop</p>
+      <h1 className="page-titre">Moroccan pottery</h1>
 
       <div className="boutique-barre">
-        <span className="boutique-nombre">{produits.length} produits</span>
-        <span>Trier par : Popularité ▾</span>
+        <span className="boutique-nombre">{produits.length} products</span>
+        <span>Sort by: Popularity ▾</span>
       </div>
 
       <div className="grille">

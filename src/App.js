@@ -64,7 +64,7 @@ function validerCommande(infos) {
         <Route path="/a-propos" element={<APropos />} />
         <Route path="/connexion" element={<Connexion />} />
       </Routes>
-      <p className="signature">Réalisé par Aymane El Haimer & Adam Elmallaly</p>
+      <p className="signature">Made by Aymane El Haimer & Adam Elmallaly</p>
     </div>
   );
 }
